@@ -88,4 +88,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df60afa7acddf46469bc501a9b33ba2a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloudBehaviour
-  left_cloud_speed: 1
+  left_cloud_speed: 500

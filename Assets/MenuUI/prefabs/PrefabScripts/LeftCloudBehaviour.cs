@@ -2,13 +2,11 @@ using UnityEngine;
 using UnityEngine.UI;
 public class CloudBehaviour : MonoBehaviour
 {
-    RectTransform rect;
-    public float left_cloud_speed = 1;
+    public float left_cloud_speed = 500;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Destroy(GetComponent<Image>(), 10);
-        rect = GetComponent<RectTransform>();
+        Destroy(this.gameObject, 10);
     }
 
     // Update is called once per frame
@@ -19,6 +17,6 @@ public class CloudBehaviour : MonoBehaviour
 
     private void Cloud_movement()
     {
-        rect.anchoredPosition += new Vector2(Time.deltaTime * left_cloud_speed, 0);
+        transform.position += new Vector3(left_cloud_speed * Time.deltaTime, 0, 0);
     }
 }

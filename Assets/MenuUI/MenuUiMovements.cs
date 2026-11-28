@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 public class MenuUiMovements : MonoBehaviour
 {
@@ -39,12 +40,22 @@ public class MenuUiMovements : MonoBehaviour
     {
         if(Random.Range(1, 3) == 1)
         {
-            Instantiate(left_cloud, new Vector3(-860, Random.Range(-572, 586), 0), Quaternion.identity, cloud_parent);
+            Instantiate(left_cloud, new Vector3(-860, Random.Range(-372, 1100), 0), Quaternion.identity, cloud_parent);
         }
 
         else
         {
-            Instantiate(right_cloud, new Vector3(880, Random.Range(-572, 586), 0), Quaternion.identity, cloud_parent);
+            Instantiate(right_cloud, new Vector3(1100, Random.Range(-372, 1100), 0), Quaternion.identity, cloud_parent);
         }
+    }
+
+    public void Play_Button()
+    {
+        SceneManager.LoadScene("Gameitself");
+    }
+
+    public void Quit_Button()
+    {
+        Application.Quit();
     }
 }
