@@ -51,6 +51,7 @@ public class MenuUiMovements : MonoBehaviour
 
     public void Play_Button()
     {
+        SongBehaviour.memoryHolder += 1;
         SceneManager.LoadScene("Gameitself");
     }
 

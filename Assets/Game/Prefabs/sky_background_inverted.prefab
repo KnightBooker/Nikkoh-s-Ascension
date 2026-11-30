@@ -79,7 +79,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 827886476927392905, guid: 4a9219bb763b644459410d21fa747adc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -170,7 +170,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 827886476927392905, guid: 4a9219bb763b644459410d21fa747adc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -197,7 +197,7 @@ GameObject:
   - component: {fileID: 3258452064099375905}
   m_Layer: 0
   m_Name: sky_background_inverted
-  m_TagString: Background
+  m_TagString: InvertedBackground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -364,8 +364,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac7f31d826087084583ada10c4c3e74c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InvertedBackgroundBehaviour
-  background_speed2: 0.5
+  background_speed2: 0
   background_object: {fileID: 67872402197052795, guid: b592452ea86c92e4e9a8b3faa2e589ab, type: 3}
+  desiderio_background_object: {fileID: 6859784151537797145, guid: 7e5f1fae45c29aa458db659e7c180eb9, type: 3}
+  easter_egg_cooldown: 0
 --- !u!1 &7863107707235876557
 GameObject:
   m_ObjectHideFlags: 0
@@ -445,7 +447,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 3
   m_MaskInteraction: 0
   m_Sprite: {fileID: 827886476927392905, guid: 4a9219bb763b644459410d21fa747adc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
