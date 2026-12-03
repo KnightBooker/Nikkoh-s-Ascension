@@ -17,6 +17,11 @@ TagManager:
   - SoundButton
   - SoundButton1
   - SoundButton2
+  - SoundButtonBehavior
+  - UIManager
+  - PlayerPepa
+  - CharacterSelectionPanel
+  - CharacterSelected
   layers:
   - Default
   - TransparentFX

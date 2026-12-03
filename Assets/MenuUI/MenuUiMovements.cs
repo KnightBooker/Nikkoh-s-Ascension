@@ -45,14 +45,13 @@ public class MenuUiMovements : MonoBehaviour
 
         else
         {
-            Instantiate(right_cloud, new Vector3(1100, Random.Range(-372, 1100), 0), Quaternion.identity, cloud_parent);
+            Instantiate(right_cloud, new Vector3(1650, Random.Range(-372, 1100), 0), Quaternion.identity, cloud_parent);
         }
     }
 
     public void Play_Button()
     {
-        SongBehaviour.memoryHolder += 1;
-        SceneManager.LoadScene("Gameitself");
+        SceneManager.LoadScene("MinigameSelector");
     }
 
     public void Quit_Button()
