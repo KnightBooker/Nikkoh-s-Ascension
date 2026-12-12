@@ -44,7 +44,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if(collision.gameObject.tag == "Barrier")
         {
-            if(canI_play == true)
+            if(canI_play == true && GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
             {
                 hitSound.Play();
             }

@@ -22,6 +22,10 @@ TagManager:
   - PlayerPepa
   - CharacterSelectionPanel
   - CharacterSelected
+  - BackgroundSpawner
+  - BackgroundKiller
+  - Obstacle Killer
+  - DeathCollider
   layers:
   - Default
   - TransparentFX

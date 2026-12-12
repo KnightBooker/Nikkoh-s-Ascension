@@ -3278,7 +3278,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1625454680}
-  - component: {fileID: 1625454679}
+  - component: {fileID: 1625454681}
   m_Layer: 0
   m_Name: Obstacle_spawner
   m_TagString: Untagged
@@ -3286,30 +3286,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1625454679
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1625454678}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a72d80109e7ef714596a986511f54050, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
-  advancedState: 0
-  obstaclePillar: {fileID: 7381426507503584792, guid: cc325bd4cc3dfcb41b632e5fdbdf1aad, type: 3}
-  obstacleDog_paw: {fileID: 2680243729108254560, guid: 5808db8ebdbe37140aba940ebd6d150e, type: 3}
-  obstacleDog_bone: {fileID: 8222532669215580552, guid: a070a3a741ba33a49a92aa10f1bc55a5, type: 3}
-  advanced_obstaclePillar: {fileID: 8851051571281768753, guid: 338c38aa7362a37419bb120af6881883, type: 3}
-  advanced_obstacleDog_paw: {fileID: 8616592152256974331, guid: 0eb9c1ad033f84841a52db5e7d3d8900, type: 3}
-  advanced_obstacleDog_bone: {fileID: 4215349651888234821, guid: f572c1ef920d45d44be4b22f58772dc9, type: 3}
-  randomRange_cooldown: 0
-  advanced_randomRange_cooldown: 0
-  rotation_value: 0
-  obstacle_cooldown: 0
-  scoreTotal: 0
 --- !u!4 &1625454680
 Transform:
   m_ObjectHideFlags: 0
@@ -3325,6 +3301,30 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1625454681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1625454678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 882130e72273d384f92be5fc964d0d28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::theObstacleSpawner
+  advancedState: 0
+  obstaclePillar: {fileID: 7381426507503584792, guid: cc325bd4cc3dfcb41b632e5fdbdf1aad, type: 3}
+  obstacleDog_paw: {fileID: 2680243729108254560, guid: 5808db8ebdbe37140aba940ebd6d150e, type: 3}
+  obstacleDog_bone: {fileID: 8222532669215580552, guid: a070a3a741ba33a49a92aa10f1bc55a5, type: 3}
+  advanced_obstaclePillar: {fileID: 8851051571281768753, guid: 338c38aa7362a37419bb120af6881883, type: 3}
+  advanced_obstacleDog_paw: {fileID: 8616592152256974331, guid: 0eb9c1ad033f84841a52db5e7d3d8900, type: 3}
+  advanced_obstacleDog_bone: {fileID: 4215349651888234821, guid: f572c1ef920d45d44be4b22f58772dc9, type: 3}
+  randomRange_cooldown: 0
+  advanced_randomRange_cooldown: 0
+  rotation_value: 0
+  obstacle_cooldown: 0
+  scoreTotal: 0
 --- !u!1 &1636597915
 GameObject:
   m_ObjectHideFlags: 0
