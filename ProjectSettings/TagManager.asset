@@ -26,6 +26,9 @@ TagManager:
   - BackgroundKiller
   - Obstacle Killer
   - DeathCollider
+  - Void
+  - RightVerticalScreenProtector
+  - LeftVerticalScreenProtector
   layers:
   - Default
   - TransparentFX

@@ -14,6 +14,7 @@ public class UIGameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Screen.orientation = ScreenOrientation.Portrait;
         gameOver_delay = 2;
         isPlayer_dead = false;
         Time.timeScale = 0;

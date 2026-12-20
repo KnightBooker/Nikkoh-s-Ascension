@@ -6,9 +6,11 @@ public class CliffJumpScoreManager : MonoBehaviour
     public float cliffBackground_globalSpeed;
     public float cliffObstacle_globalSpeed;
     public float cliffObstacle_cooldownSpeed;
+    public bool canEarn_points;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        canEarn_points = false;
         cliffObstacle_globalSpeed = 7;
         cliffBackground_globalSpeed = 7;
     }
@@ -19,7 +21,10 @@ public class CliffJumpScoreManager : MonoBehaviour
         Score_Cooldown();
         cliffObstacle_globalSpeed = (cliffScore_value / 20) + 5;
         cliffBackground_globalSpeed = (cliffScore_value / 20) + 5;
-        cliffScore_value += Time.deltaTime * 3;
+        if(canEarn_points == true)
+        {
+            cliffScore_value += Time.deltaTime * 3;
+        }
     }
 
     private void Score_Cooldown()

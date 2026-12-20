@@ -30,12 +30,12 @@ public class PlayerPepaMovement : MonoBehaviour
            pepaPlayer_anim.Play("pepaAnimation", -1, 0f);
            if(GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
             {
-                if(canI_play == true)
+                if(canI_play == true && GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
                 {
                     move_sound.Play();
                 }
             }
-           GetComponent<Rigidbody2D>().AddForce(Vector2.up * 5, ForceMode2D.Impulse); 
+           GetComponent<Rigidbody2D>().linearVelocity = new Vector2(0, 5); 
         }
     }
 
@@ -43,7 +43,7 @@ public class PlayerPepaMovement : MonoBehaviour
     {
         if(collision.gameObject.tag == "Barrier")
         {
-            if(canI_play == true)
+            if(canI_play == true && GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
             {
                 hitSound.Play();
             }

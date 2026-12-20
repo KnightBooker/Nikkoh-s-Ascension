@@ -31,12 +31,12 @@ public class PlayerMovement : MonoBehaviour
            player_anim.Play("player_animation", -1, 0f);
            if(GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
             {
-                if(canI_play == true)
+                if(canI_play == true && GameObject.FindGameObjectWithTag("SoundButtonBehavior").GetComponent<SoundButtonBehavior>().isAudio_enabled == true)
                 {
                     move_sound.Play();
                 }
             }
-           GetComponent<Rigidbody2D>().AddForce(Vector2.up * 5, ForceMode2D.Impulse); 
+           GetComponent<Rigidbody2D>().linearVelocity = new Vector2(0, 5); 
         }
     }
 
